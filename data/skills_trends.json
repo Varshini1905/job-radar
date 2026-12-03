@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-02T07:24:11.821485+00:00",
+  "updated_at": "2026-12-03T09:36:36.096909+00:00",
   "skill_frequency": [
     [
       "aws",
-      91
+      90
     ],
     [
       "kubernetes",
-      19
-    ],
-    [
-      "s3",
-      14
+      18
     ],
     [
       "cad",
-      13
+      14
     ],
     [
-      "ci/cd",
-      12
+      "s3",
+      13
     ],
     [
       "cloud security",
       12
     ],
     [
+      "ci/cd",
+      11
+    ],
+    [
       "cyber",
-      10
+      11
     ],
     [
       "azure",
@@ -82,6 +82,10 @@
       2
     ],
     [
+      "cybersecurity",
+      2
+    ],
+    [
       "siem",
       2
     ],
@@ -102,11 +106,11 @@
       1
     ],
     [
-      "cybersecurity",
+      "network security",
       1
     ],
     [
-      "network security",
+      "itom",
       1
     ]
   ]
