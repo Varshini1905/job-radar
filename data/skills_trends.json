@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03T09:36:36.096909+00:00",
+  "updated_at": "2026-12-04T07:01:32.270727+00:00",
   "skill_frequency": [
     [
       "aws",
-      90
+      93
     ],
     [
       "kubernetes",
@@ -18,19 +18,23 @@
       13
     ],
     [
-      "cloud security",
+      "ci/cd",
       12
     ],
     [
-      "ci/cd",
-      11
-    ],
-    [
-      "cyber",
+      "cloud security",
       11
     ],
     [
       "azure",
+      10
+    ],
+    [
+      "cyber",
+      10
+    ],
+    [
+      "gcp",
       9
     ],
     [
@@ -38,16 +42,12 @@
       9
     ],
     [
-      "gcp",
-      7
-    ],
-    [
       "terraform",
-      7
+      8
     ],
     [
       "google cloud",
-      7
+      8
     ],
     [
       "incident response",
@@ -66,19 +66,23 @@
       4
     ],
     [
-      "sre",
+      "malware",
       3
     ],
     [
-      "malware",
-      2
+      "vulnerability",
+      3
     ],
     [
       "iam",
       2
     ],
     [
-      "vulnerability",
+      "sre",
+      2
+    ],
+    [
+      "penetration testing",
       2
     ],
     [
@@ -95,10 +99,6 @@
     ],
     [
       "firewall",
-      1
-    ],
-    [
-      "penetration testing",
       1
     ],
     [
