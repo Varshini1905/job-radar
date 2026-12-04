@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:01:32.270727+00:00",
+  "updated_at": "2026-12-04T16:31:42.969021+00:00",
   "skill_frequency": [
     [
       "aws",
@@ -7,19 +7,19 @@
     ],
     [
       "kubernetes",
-      18
-    ],
-    [
-      "cad",
-      14
+      17
     ],
     [
       "s3",
+      14
+    ],
+    [
+      "cad",
       13
     ],
     [
       "ci/cd",
-      12
+      11
     ],
     [
       "cloud security",
@@ -38,11 +38,11 @@
       9
     ],
     [
-      "docker",
-      9
+      "terraform",
+      8
     ],
     [
-      "terraform",
+      "docker",
       8
     ],
     [
@@ -54,15 +54,15 @@
       6
     ],
     [
-      "devops",
-      6
-    ],
-    [
       "ansible",
       5
     ],
     [
       "site reliability",
+      4
+    ],
+    [
+      "devops",
       4
     ],
     [
