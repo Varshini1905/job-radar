@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T09:39:52.950393+00:00",
+  "updated_at": "2026-12-06T18:23:43.906622+00:00",
   "skill_frequency": [
     [
       "aws",
-      92
+      91
     ],
     [
       "kubernetes",
@@ -27,15 +27,15 @@
     ],
     [
       "azure",
-      10
-    ],
-    [
-      "gcp",
       9
     ],
     [
       "cyber",
       9
+    ],
+    [
+      "gcp",
+      8
     ],
     [
       "terraform",
@@ -70,12 +70,12 @@
       3
     ],
     [
-      "vulnerability",
+      "iam",
       3
     ],
     [
-      "iam",
-      2
+      "vulnerability",
+      3
     ],
     [
       "sre",
