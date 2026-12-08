@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-07T10:45:19.206881+00:00",
+  "updated_at": "2026-12-08T00:58:12.983094+00:00",
   "skill_frequency": [
     [
       "aws",
-      90
+      92
     ],
     [
       "kubernetes",
       17
     ],
     [
-      "cad",
-      13
+      "s3",
+      14
     ],
     [
-      "s3",
+      "cad",
       13
     ],
     [
@@ -62,8 +62,16 @@
       4
     ],
     [
+      "vulnerability",
+      4
+    ],
+    [
       "devops",
       4
+    ],
+    [
+      "penetration testing",
+      3
     ],
     [
       "malware",
@@ -74,15 +82,11 @@
       3
     ],
     [
-      "vulnerability",
-      3
-    ],
-    [
-      "sre",
+      "firewall",
       2
     ],
     [
-      "penetration testing",
+      "sre",
       2
     ],
     [
@@ -90,11 +94,11 @@
       2
     ],
     [
-      "security operations",
+      "threat intelligence",
       1
     ],
     [
-      "firewall",
+      "security operations",
       1
     ],
     [
