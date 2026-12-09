@@ -1,72 +1,72 @@
 {
-  "updated_at": "2026-12-08T12:35:40.018489+00:00",
+  "updated_at": "2026-12-09T00:26:31.240174+00:00",
   "skill_frequency": [
     [
       "aws",
-      92
+      87
     ],
     [
       "kubernetes",
-      17
+      20
     ],
     [
-      "s3",
-      14
+      "ci/cd",
+      18
     ],
     [
       "cad",
       13
     ],
     [
-      "ci/cd",
-      11
+      "s3",
+      13
+    ],
+    [
+      "docker",
+      12
     ],
     [
       "cloud security",
       11
     ],
     [
-      "azure",
-      9
-    ],
-    [
       "cyber",
       9
     ],
     [
+      "azure",
+      7
+    ],
+    [
       "gcp",
-      8
-    ],
-    [
-      "terraform",
-      8
-    ],
-    [
-      "docker",
-      8
+      7
     ],
     [
       "google cloud",
-      8
+      7
     ],
     [
       "incident response",
       6
     ],
     [
-      "ansible",
-      5
+      "terraform",
+      6
+    ],
+    [
+      "devops",
+      6
     ],
     [
       "site reliability",
       4
     ],
     [
-      "vulnerability",
+      "ansible",
       4
     ],
     [
-      "devops",
+      "vulnerability",
       4
     ],
     [
