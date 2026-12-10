@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-10T04:49:57.798647+00:00",
+  "updated_at": "2026-12-10T21:37:59.631398+00:00",
   "skill_frequency": [
     [
       "aws",
-      83
+      81
     ],
     [
       "kubernetes",
-      21
+      20
     ],
     [
       "ci/cd",
-      18
+      17
     ],
     [
       "s3",
       15
     ],
     [
-      "docker",
-      12
+      "cad",
+      13
     ],
     [
-      "cad",
-      12
+      "docker",
+      11
     ],
     [
       "cloud security",
-      11
+      10
     ],
     [
       "cyber",
@@ -38,36 +38,36 @@
       7
     ],
     [
-      "gcp",
-      7
-    ],
-    [
       "google cloud",
       7
     ],
     [
-      "incident response",
+      "gcp",
       6
+    ],
+    [
+      "incident response",
+      5
     ],
     [
       "terraform",
-      6
+      5
     ],
     [
       "devops",
-      6
-    ],
-    [
-      "site reliability",
-      4
-    ],
-    [
-      "ansible",
-      4
+      5
     ],
     [
       "vulnerability",
       4
+    ],
+    [
+      "site reliability",
+      3
+    ],
+    [
+      "ansible",
+      3
     ],
     [
       "penetration testing",
@@ -82,14 +82,6 @@
       2
     ],
     [
-      "iam",
-      2
-    ],
-    [
-      "sre",
-      2
-    ],
-    [
       "siem",
       2
     ],
@@ -98,11 +90,15 @@
       1
     ],
     [
-      "security operations",
+      "iam",
       1
     ],
     [
       "splunk",
+      1
+    ],
+    [
+      "sre",
       1
     ],
     [
