@@ -143,6 +143,7 @@
   "gh_databricks_8760319002",
   "gh_databricks_8760332002",
   "gh_databricks_8805589002",
+  "gh_databricks_8878948002",
   "gh_databricks_8878949002",
   "gh_databricks_8931449002",
   "gh_databricks_8932117002",
@@ -246,6 +247,8 @@
   "gh_mongodb_8264146",
   "gh_mongodb_8331479",
   "gh_mongodb_8337438",
+  "gh_mongodb_8467935",
+  "gh_mongodb_8484337",
   "gh_okta_7463779",
   "gh_okta_7465810",
   "gh_okta_7793061",
@@ -395,5 +398,6 @@
   "rok_1138627",
   "rok_1138631",
   "rok_1138635",
-  "rok_1138667"
+  "rok_1138667",
+  "rok_1138907"
 ]

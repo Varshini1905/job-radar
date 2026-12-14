@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-14T01:27:59.621811+00:00",
+  "updated_at": "2026-12-14T16:35:52.943883+00:00",
   "skill_frequency": [
     [
       "aws",
-      77
+      79
     ],
     [
       "kubernetes",
-      19
+      20
     ],
     [
       "ci/cd",
@@ -15,7 +15,11 @@
     ],
     [
       "s3",
-      15
+      14
+    ],
+    [
+      "azure",
+      11
     ],
     [
       "docker",
@@ -30,20 +34,16 @@
       9
     ],
     [
+      "google cloud",
+      9
+    ],
+    [
       "cyber",
       9
     ],
     [
-      "azure",
-      8
-    ],
-    [
       "gcp",
-      7
-    ],
-    [
-      "google cloud",
-      7
+      8
     ],
     [
       "incident response",
