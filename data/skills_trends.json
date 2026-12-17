@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T07:55:21.200527+00:00",
+  "updated_at": "2026-12-17T14:45:09.056413+00:00",
   "skill_frequency": [
     [
       "aws",
-      76
+      77
     ],
     [
       "kubernetes",
@@ -34,11 +34,11 @@
       10
     ],
     [
-      "google cloud",
-      9
+      "cyber",
+      10
     ],
     [
-      "cyber",
+      "google cloud",
       9
     ],
     [
@@ -82,6 +82,10 @@
       2
     ],
     [
+      "cybersecurity",
+      2
+    ],
+    [
       "siem",
       2
     ],
@@ -102,11 +106,11 @@
       1
     ],
     [
-      "cybersecurity",
+      "network security",
       1
     ],
     [
-      "network security",
+      "cyber security",
       1
     ]
   ]
