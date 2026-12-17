@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T18:31:07.543675+00:00",
+  "updated_at": "2026-12-17T01:12:49.739436+00:00",
   "skill_frequency": [
     [
       "aws",
-      76
+      75
     ],
     [
       "kubernetes",
-      21
+      20
     ],
     [
       "ci/cd",
@@ -27,15 +27,11 @@
     ],
     [
       "docker",
-      11
+      10
     ],
     [
       "cloud security",
       10
-    ],
-    [
-      "gcp",
-      9
     ],
     [
       "google cloud",
@@ -46,8 +42,8 @@
       9
     ],
     [
-      "devops",
-      6
+      "gcp",
+      8
     ],
     [
       "incident response",
@@ -55,6 +51,10 @@
     ],
     [
       "terraform",
+      5
+    ],
+    [
+      "devops",
       5
     ],
     [
