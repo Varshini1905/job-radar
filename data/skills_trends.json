@@ -1,25 +1,21 @@
 {
-  "updated_at": "2026-12-21T03:09:36.474296+00:00",
+  "updated_at": "2026-12-21T11:22:28.704500+00:00",
   "skill_frequency": [
     [
       "aws",
-      82
+      79
+    ],
+    [
+      "kubernetes",
+      19
     ],
     [
       "ci/cd",
       18
     ],
     [
-      "kubernetes",
-      17
-    ],
-    [
       "azure",
       14
-    ],
-    [
-      "cad",
-      13
     ],
     [
       "s3",
@@ -30,11 +26,11 @@
       11
     ],
     [
-      "cloud security",
+      "docker",
       10
     ],
     [
-      "cyber",
+      "cloud security",
       10
     ],
     [
@@ -42,12 +38,16 @@
       9
     ],
     [
-      "docker",
+      "cyber",
+      9
+    ],
+    [
+      "cad",
       8
     ],
     [
       "devops",
-      6
+      7
     ],
     [
       "incident response",
@@ -82,10 +82,6 @@
       2
     ],
     [
-      "cybersecurity",
-      2
-    ],
-    [
       "network security",
       2
     ],
@@ -110,11 +106,11 @@
       1
     ],
     [
-      "information security",
+      "cybersecurity",
       1
     ],
     [
-      "cyber security",
+      "information security",
       1
     ]
   ]
