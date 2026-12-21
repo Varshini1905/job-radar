@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-20T22:57:29.557473+00:00",
+  "updated_at": "2026-12-21T03:09:36.474296+00:00",
   "skill_frequency": [
     [
       "aws",
       82
     ],
     [
-      "kubernetes",
-      19
-    ],
-    [
       "ci/cd",
       18
+    ],
+    [
+      "kubernetes",
+      17
     ],
     [
       "azure",
@@ -30,10 +30,6 @@
       11
     ],
     [
-      "docker",
-      10
-    ],
-    [
       "cloud security",
       10
     ],
@@ -44,6 +40,10 @@
     [
       "google cloud",
       9
+    ],
+    [
+      "docker",
+      8
     ],
     [
       "devops",
