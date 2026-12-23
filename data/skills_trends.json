@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23T00:03:36.329227+00:00",
+  "updated_at": "2026-12-23T08:01:55.214064+00:00",
   "skill_frequency": [
     [
       "aws",
-      74
+      73
     ],
     [
       "kubernetes",
@@ -11,7 +11,7 @@
     ],
     [
       "ci/cd",
-      18
+      17
     ],
     [
       "s3",
@@ -90,10 +90,6 @@
       2
     ],
     [
-      "information security",
-      2
-    ],
-    [
       "iam",
       1
     ],
@@ -115,6 +111,10 @@
     ],
     [
       "soc analyst",
+      1
+    ],
+    [
+      "information security",
       1
     ],
     [
