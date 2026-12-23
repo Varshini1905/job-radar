@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23T16:56:51.505925+00:00",
+  "updated_at": "2026-12-23T22:25:23.989003+00:00",
   "skill_frequency": [
     [
       "aws",
-      73
+      71
     ],
     [
       "kubernetes",
@@ -38,6 +38,10 @@
       9
     ],
     [
+      "incident response",
+      8
+    ],
+    [
       "gcp",
       8
     ],
@@ -50,11 +54,11 @@
       7
     ],
     [
-      "incident response",
-      6
+      "terraform",
+      5
     ],
     [
-      "terraform",
+      "siem",
       5
     ],
     [
@@ -74,10 +78,6 @@
       3
     ],
     [
-      "siem",
-      3
-    ],
-    [
       "site reliability",
       2
     ],
@@ -87,6 +87,10 @@
     ],
     [
       "firewall",
+      2
+    ],
+    [
+      "threat detection",
       2
     ],
     [
