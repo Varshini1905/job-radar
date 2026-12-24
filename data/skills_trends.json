@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24T12:57:48.501793+00:00",
+  "updated_at": "2026-12-24T19:43:17.374147+00:00",
   "skill_frequency": [
     [
       "aws",
-      69
+      68
     ],
     [
       "kubernetes",
@@ -19,7 +19,7 @@
     ],
     [
       "s3",
-      13
+      12
     ],
     [
       "cloud security",
@@ -111,6 +111,10 @@
     ],
     [
       "network security",
+      1
+    ],
+    [
+      "itsm",
       1
     ],
     [
