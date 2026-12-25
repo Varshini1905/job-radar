@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T11:14:47.903727+00:00",
+  "updated_at": "2026-12-25T18:04:55.842902+00:00",
   "skill_frequency": [
     [
       "aws",
-      68
+      67
     ],
     [
       "kubernetes",
@@ -15,22 +15,18 @@
     ],
     [
       "azure",
-      13
+      12
     ],
     [
       "s3",
       12
     ],
     [
-      "cloud security",
-      11
-    ],
-    [
       "docker",
       10
     ],
     [
-      "google cloud",
+      "cloud security",
       10
     ],
     [
@@ -42,23 +38,27 @@
       9
     ],
     [
-      "incident response",
-      8
+      "google cloud",
+      9
     ],
     [
       "cad",
       8
     ],
     [
+      "incident response",
+      7
+    ],
+    [
       "devops",
       7
     ],
     [
-      "siem",
-      6
+      "terraform",
+      5
     ],
     [
-      "terraform",
+      "siem",
       5
     ],
     [
@@ -86,10 +86,6 @@
       2
     ],
     [
-      "threat intelligence",
-      2
-    ],
-    [
       "firewall",
       2
     ],
@@ -100,6 +96,10 @@
     [
       "cybersecurity",
       2
+    ],
+    [
+      "threat intelligence",
+      1
     ],
     [
       "splunk",
@@ -115,18 +115,6 @@
     ],
     [
       "itsm",
-      1
-    ],
-    [
-      "soc analyst",
-      1
-    ],
-    [
-      "information security",
-      1
-    ],
-    [
-      "security operations",
       1
     ]
   ]
