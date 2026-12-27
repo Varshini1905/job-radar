@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T01:06:14.984766+00:00",
+  "updated_at": "2026-12-27T07:58:09.737822+00:00",
   "skill_frequency": [
     [
       "aws",
-      68
+      66
     ],
     [
       "kubernetes",
@@ -18,12 +18,12 @@
       13
     ],
     [
-      "azure",
-      12
-    ],
-    [
       "cyber",
       11
+    ],
+    [
+      "azure",
+      10
     ],
     [
       "docker",
@@ -32,10 +32,6 @@
     [
       "cloud security",
       10
-    ],
-    [
-      "gcp",
-      9
     ],
     [
       "google cloud",
@@ -48,6 +44,10 @@
     [
       "cad",
       8
+    ],
+    [
+      "gcp",
+      7
     ],
     [
       "devops",
