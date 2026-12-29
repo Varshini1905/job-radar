@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:14:16.999783+00:00",
+  "updated_at": "2026-12-29T21:58:08.184491+00:00",
   "skill_frequency": [
     [
       "aws",
@@ -7,11 +7,11 @@
     ],
     [
       "kubernetes",
-      19
+      20
     ],
     [
       "ci/cd",
-      18
+      19
     ],
     [
       "s3",
@@ -19,7 +19,7 @@
     ],
     [
       "cyber",
-      12
+      13
     ],
     [
       "cloud security",
@@ -38,11 +38,11 @@
       9
     ],
     [
-      "incident response",
+      "cad",
       8
     ],
     [
-      "cad",
+      "devops",
       8
     ],
     [
@@ -50,16 +50,16 @@
       7
     ],
     [
-      "devops",
-      7
+      "incident response",
+      6
     ],
     [
       "terraform",
       5
     ],
     [
-      "siem",
-      5
+      "cybersecurity",
+      4
     ],
     [
       "ansible",
@@ -86,11 +86,7 @@
       3
     ],
     [
-      "cybersecurity",
-      3
-    ],
-    [
-      "threat detection",
+      "siem",
       3
     ],
     [
@@ -114,7 +110,23 @@
       1
     ],
     [
+      "cyber security",
+      1
+    ],
+    [
+      "jenkins",
+      1
+    ],
+    [
+      "github actions",
+      1
+    ],
+    [
       "itsm",
+      1
+    ],
+    [
+      "threat detection",
       1
     ]
   ]
