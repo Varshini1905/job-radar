@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-28T20:28:00.869380+00:00",
+  "updated_at": "2026-12-29T04:04:22.153904+00:00",
   "skill_frequency": [
     [
       "aws",
-      66
-    ],
-    [
-      "kubernetes",
-      19
+      65
     ],
     [
       "ci/cd",
       18
+    ],
+    [
+      "kubernetes",
+      17
     ],
     [
       "s3",
@@ -26,10 +26,6 @@
       10
     ],
     [
-      "docker",
-      10
-    ],
-    [
       "cloud security",
       10
     ],
@@ -39,6 +35,10 @@
     ],
     [
       "incident response",
+      8
+    ],
+    [
+      "docker",
       8
     ],
     [
@@ -62,15 +62,15 @@
       5
     ],
     [
-      "vulnerability",
-      4
-    ],
-    [
       "ansible",
       3
     ],
     [
       "penetration testing",
+      3
+    ],
+    [
+      "vulnerability",
       3
     ],
     [
