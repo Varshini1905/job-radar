@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31T00:44:57.694671+00:00",
+  "updated_at": "2026-12-31T08:47:46.648928+00:00",
   "skill_frequency": [
     [
       "aws",
-      67
+      68
     ],
     [
       "kubernetes",
@@ -19,11 +19,11 @@
     ],
     [
       "cyber",
-      13
+      14
     ],
     [
       "cloud security",
-      11
+      12
     ],
     [
       "azure",
@@ -58,6 +58,10 @@
       5
     ],
     [
+      "firewall",
+      4
+    ],
+    [
       "cybersecurity",
       4
     ],
@@ -74,10 +78,6 @@
       3
     ],
     [
-      "firewall",
-      3
-    ],
-    [
       "malware",
       3
     ],
@@ -86,15 +86,15 @@
       3
     ],
     [
+      "network security",
+      3
+    ],
+    [
       "siem",
       3
     ],
     [
       "site reliability",
-      2
-    ],
-    [
-      "network security",
       2
     ],
     [
