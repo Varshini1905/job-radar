@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31T08:47:46.648928+00:00",
+  "updated_at": "2026-12-31T17:37:28.578952+00:00",
   "skill_frequency": [
     [
       "aws",
-      68
+      67
     ],
     [
       "kubernetes",
@@ -19,19 +19,19 @@
     ],
     [
       "cyber",
-      14
+      13
     ],
     [
       "cloud security",
       12
     ],
     [
-      "azure",
+      "docker",
       10
     ],
     [
-      "docker",
-      10
+      "azure",
+      9
     ],
     [
       "google cloud",
@@ -46,11 +46,11 @@
       8
     ],
     [
-      "gcp",
-      7
+      "incident response",
+      6
     ],
     [
-      "incident response",
+      "gcp",
       6
     ],
     [
@@ -59,10 +59,6 @@
     ],
     [
       "firewall",
-      4
-    ],
-    [
-      "cybersecurity",
       4
     ],
     [
@@ -82,19 +78,23 @@
       3
     ],
     [
-      "iam",
-      3
-    ],
-    [
       "network security",
       3
     ],
     [
-      "siem",
+      "cybersecurity",
       3
     ],
     [
       "site reliability",
+      2
+    ],
+    [
+      "iam",
+      2
+    ],
+    [
+      "siem",
       2
     ],
     [
@@ -123,10 +123,6 @@
     ],
     [
       "itsm",
-      1
-    ],
-    [
-      "threat detection",
       1
     ]
   ]
